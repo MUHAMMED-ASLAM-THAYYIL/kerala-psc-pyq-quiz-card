@@ -1,13 +1,10 @@
-import Counter from "./assets/components/Counter"
+
+import QuizCard from "./QuizCard";
 
 function App() {
-  
-
   return (
-   <>
-   <Counter />
-   </>
-  )
+    <QuizCard />
+  );
 }
 
-export default App
+export default App;
