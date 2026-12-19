@@ -1,10 +1,11 @@
+import Counter from "./assets/components/Counter"
 
 function App() {
   
 
   return (
    <>
-   <h1>COUNTER APP</h1>
+   <Counter />
    </>
   )
 }
